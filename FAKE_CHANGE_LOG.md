@@ -18,3 +18,4 @@
 2016-07-04 09:18:30 +0000 - update code
 2016-07-04 10:27:57 +0000 - refactor module
 2016-07-04 13:47:11 +0000 - update code
+2016-07-04 09:19:00 +0000 - improve function
