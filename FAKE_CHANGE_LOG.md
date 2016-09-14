@@ -68,3 +68,4 @@
 2016-09-09 19:32:26 +0000 - update code
 2016-09-09 15:31:52 +0000 - improve function
 2016-09-14 10:10:56 +0000 - improve function
+2016-09-14 16:02:58 +0000 - update docs
