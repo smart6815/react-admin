@@ -113,3 +113,4 @@
 2016-10-27 14:12:09 +0000 - refactor module
 2016-10-27 13:12:35 +0000 - refactor module
 2016-10-27 08:04:23 +0000 - improve function
+2016-10-29 09:12:31 +0000 - update docs
