@@ -153,3 +153,4 @@
 2016-11-26 09:00:38 +0000 - improve function
 2016-11-26 13:20:58 +0000 - improve function
 2016-11-27 12:40:59 +0000 - update code
+2016-11-27 12:49:21 +0000 - update docs
