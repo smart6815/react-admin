@@ -201,3 +201,4 @@
 2016-12-30 10:29:56 +0000 - improve function
 2017-01-01 15:45:24 +0000 - refactor module
 2017-01-05 08:34:20 +0000 - update docs
+2017-01-05 09:44:08 +0000 - update docs
