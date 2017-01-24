@@ -219,3 +219,4 @@
 2017-01-19 11:19:34 +0000 - improve function
 2017-01-24 09:50:56 +0000 - improve function
 2017-01-24 12:45:47 +0000 - update docs
+2017-01-24 13:25:52 +0000 - improve function
