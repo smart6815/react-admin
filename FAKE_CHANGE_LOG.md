@@ -305,3 +305,4 @@
 2017-04-26 16:09:33 +0000 - refactor module
 2017-04-28 19:46:05 +0000 - update code
 2017-04-28 11:11:54 +0000 - update code
+2017-04-29 15:27:15 +0000 - improve function
