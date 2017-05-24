@@ -326,3 +326,4 @@
 2017-05-21 09:44:53 +0000 - refactor module
 2017-05-21 12:29:18 +0000 - refactor module
 2017-05-21 20:21:57 +0000 - refactor module
+2017-05-24 18:36:30 +0000 - improve function
