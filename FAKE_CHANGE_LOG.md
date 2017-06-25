@@ -359,3 +359,4 @@
 2017-06-24 10:35:12 +0000 - update code
 2017-06-25 17:35:49 +0000 - refactor module
 2017-06-25 17:49:46 +0000 - update docs
+2017-06-25 20:17:04 +0000 - improve function
