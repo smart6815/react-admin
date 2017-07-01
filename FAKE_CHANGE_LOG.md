@@ -370,3 +370,4 @@
 2017-06-30 17:21:29 +0000 - refactor module
 2017-07-01 08:19:41 +0000 - update code
 2017-07-01 20:42:37 +0000 - update code
+2017-07-01 20:14:59 +0000 - improve function
