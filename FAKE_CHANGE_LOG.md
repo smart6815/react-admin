@@ -401,3 +401,4 @@
 2017-08-05 10:56:40 +0000 - refactor module
 2017-08-05 10:47:11 +0000 - update code
 2017-08-06 12:46:31 +0000 - refactor module
+2017-08-06 09:57:51 +0000 - improve function
